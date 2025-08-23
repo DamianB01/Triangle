@@ -33,20 +33,20 @@ It calculates properties of triangles and checks if they are valid and/or right-
 
 ## 📌 Example Output
 
-Sides of triangle: 2.50, 3.20, 3.80
-Is this a triangle? Yes
-Is this a right triangle? No
-Perimeter: 9.50
-Area: 3.88
+Sides of triangle: 2.50, 3.20, 3.80  
+Is this a triangle? Yes  
+Is this a right triangle? No  
+Perimeter: 9.50  
+Area: 3.88  
 
-Sides of triangle: 3.00, 4.00, 5.00
-Is this a triangle? Yes
-Is this a right triangle? Yes
-Perimeter: 12.00
-Area: 6.00
+Sides of triangle: 3.00, 4.00, 5.00  
+Is this a triangle? Yes  
+Is this a right triangle? Yes  
+Perimeter: 12.00  
+Area: 6.00  
 
-Sides of triangle: 1.75, 2.44, 5.40
-Is this a triangle? No
-Is this a right triangle? No
-Perimeter: 0.00
-Area: 0.00
+Sides of triangle: 1.75, 2.44, 5.40  
+Is this a triangle? No  
+Is this a right triangle? No  
+Perimeter: 0.00  
+Area: 0.00  
